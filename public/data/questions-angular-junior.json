@@ -1,0 +1,1382 @@
+[
+  {
+    "id": 1,
+    "title": "Fundamentos e componentes",
+    "question": "O que é um componente em Angular?",
+    "options": [
+      {
+        "description": "Um módulo obrigatório de roteamento.",
+        "isAnswered": false
+      },
+      {
+        "description": "Uma classe associada a um template e a metadados de interface.",
+        "isAnswered": true
+      },
+      {
+        "description": "Uma função exclusiva para acessar APIs.",
+        "isAnswered": false
+      },
+      {
+        "description": "Um arquivo CSS global.",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Fundamentos e componentes",
+    "question": "Qual comando do Angular CLI cria um projeto?",
+    "options": [
+      {
+        "description": "ng new minha-app",
+        "isAnswered": true
+      },
+      {
+        "description": "ng build minha-app",
+        "isAnswered": false
+      },
+      {
+        "description": "ng serve minha-app",
+        "isAnswered": false
+      },
+      {
+        "description": "ng generate minha-app",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Fundamentos e componentes",
+    "question": "Qual comando gera um componente chamado perfil?",
+    "options": [
+      {
+        "description": "ng generate component perfil",
+        "isAnswered": true
+      },
+      {
+        "description": "ng build perfil",
+        "isAnswered": false
+      },
+      {
+        "description": "ng generate service perfil",
+        "isAnswered": false
+      },
+      {
+        "description": "ng new component perfil",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Fundamentos e componentes",
+    "question": "Qual metadata define a tag HTML de um componente?",
+    "options": [
+      {
+        "description": "selector",
+        "isAnswered": true
+      },
+      {
+        "description": "providers",
+        "isAnswered": false
+      },
+      {
+        "description": "templateUrl",
+        "isAnswered": false
+      },
+      {
+        "description": "styleUrl",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Fundamentos e componentes",
+    "question": "Como um componente standalone disponibiliza uma dependência de template?",
+    "options": [
+      {
+        "description": "Adiciona a dependência em declarations do próprio componente.",
+        "isAnswered": false
+      },
+      {
+        "description": "Inclui a dependência apenas no arquivo CSS.",
+        "isAnswered": false
+      },
+      {
+        "description": "Usa providers para registrar qualquer pipe no template.",
+        "isAnswered": false
+      },
+      {
+        "description": "Inclui o componente, diretiva, pipe ou módulo em imports.",
+        "isAnswered": true
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Fundamentos e componentes",
+    "question": "Qual hook roda uma vez após os inputs iniciais serem definidos?",
+    "options": [
+      {
+        "description": "ngOnInit",
+        "isAnswered": true
+      },
+      {
+        "description": "ngDoCheck",
+        "isAnswered": false
+      },
+      {
+        "description": "ngAfterViewChecked",
+        "isAnswered": false
+      },
+      {
+        "description": "ngOnDestroy",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Templates e comunicação",
+    "question": "Qual sintaxe exibe o valor de nome no HTML?",
+    "options": [
+      {
+        "description": "(nome)",
+        "isAnswered": false
+      },
+      {
+        "description": "[nome]",
+        "isAnswered": false
+      },
+      {
+        "description": "{{ nome }}",
+        "isAnswered": true
+      },
+      {
+        "description": "#nome",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Templates e comunicação",
+    "question": "Qual sintaxe vincula disabled a uma propriedade booleana?",
+    "options": [
+      {
+        "description": "(disabled)=\"isLoading\"",
+        "isAnswered": false
+      },
+      {
+        "description": "[disabled]=\"isLoading\"",
+        "isAnswered": true
+      },
+      {
+        "description": "disabled=\"{{ 'false' }}\"",
+        "isAnswered": false
+      },
+      {
+        "description": "#disabled=\"isLoading\"",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Templates e comunicação",
+    "question": "Como executar salvar() quando o botão é clicado?",
+    "options": [
+      {
+        "description": "#click=\"salvar()\"",
+        "isAnswered": false
+      },
+      {
+        "description": "[click]=\"salvar()\"",
+        "isAnswered": false
+      },
+      {
+        "description": "(click)=\"salvar()\"",
+        "isAnswered": true
+      },
+      {
+        "description": "{{ click: salvar() }}",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Templates e comunicação",
+    "question": "Qual sintaxe realiza two-way binding com ngModel?",
+    "options": [
+      {
+        "description": "(ngModel)=\"nome\"",
+        "isAnswered": false
+      },
+      {
+        "description": "{{ ngModel }}",
+        "isAnswered": false
+      },
+      {
+        "description": "[ngModel]=\"nome\"",
+        "isAnswered": false
+      },
+      {
+        "description": "[(ngModel)]=\"nome\"",
+        "isAnswered": true
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Templates e comunicação",
+    "question": "Como um componente filho recebe dados do pai?",
+    "options": [
+      {
+        "description": "Por @Output() somente.",
+        "isAnswered": false
+      },
+      {
+        "description": "Por uma propriedade input() ou @Input().",
+        "isAnswered": true
+      },
+      {
+        "description": "Por um pipe obrigatório.",
+        "isAnswered": false
+      },
+      {
+        "description": "Pelo ngOnDestroy do pai.",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Templates e comunicação",
+    "question": "Como um filho notifica o pai de uma ação?",
+    "options": [
+      {
+        "description": "Altera diretamente a variável local privada do pai.",
+        "isAnswered": false
+      },
+      {
+        "description": "Emite um output() ou EventEmitter declarado com @Output().",
+        "isAnswered": true
+      },
+      {
+        "description": "Invoca ngOnInit() do pai.",
+        "isAnswered": false
+      },
+      {
+        "description": "Usa @Input() para disparar o evento.",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Diretivas, pipes e controle de fluxo",
+    "question": "Qual bloco renderiza conteúdo somente quando logado é verdadeiro?",
+    "options": [
+      {
+        "description": "@if (logado) { ... }",
+        "isAnswered": true
+      },
+      {
+        "description": "@for (logado) { ... }",
+        "isAnswered": false
+      },
+      {
+        "description": "@let if = logado",
+        "isAnswered": false
+      },
+      {
+        "description": "@switch (true) { logado }",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Diretivas, pipes e controle de fluxo",
+    "question": "Em @for, por que usar track item.id?",
+    "options": [
+      {
+        "description": "Para bloquear itens com ID repetido na API.",
+        "isAnswered": false
+      },
+      {
+        "description": "Para converter ID em texto.",
+        "isAnswered": false
+      },
+      {
+        "description": "Para ordenar os itens por ID.",
+        "isAnswered": false
+      },
+      {
+        "description": "Para associar cada item da coleção à sua representação no DOM.",
+        "isAnswered": true
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Diretivas, pipes e controle de fluxo",
+    "question": "Qual binding adiciona a classe ativo quando selecionado é true?",
+    "options": [
+      {
+        "description": "[class.ativo]=\"selecionado\"",
+        "isAnswered": true
+      },
+      {
+        "description": "class=\"selecionado\"",
+        "isAnswered": false
+      },
+      {
+        "description": "[style.ativo]=\"selecionado\"",
+        "isAnswered": false
+      },
+      {
+        "description": "(class.ativo)=\"selecionado\"",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Diretivas, pipes e controle de fluxo",
+    "question": "Qual decorator define uma diretiva personalizada?",
+    "options": [
+      {
+        "description": "@Directive",
+        "isAnswered": true
+      },
+      {
+        "description": "@NgModule",
+        "isAnswered": false
+      },
+      {
+        "description": "@Pipe",
+        "isAnswered": false
+      },
+      {
+        "description": "@Injectable",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Diretivas, pipes e controle de fluxo",
+    "question": "O que {{ nome | uppercase }} produz se nome = 'ana'?",
+    "options": [
+      {
+        "description": "Ana",
+        "isAnswered": false
+      },
+      {
+        "description": "undefined",
+        "isAnswered": false
+      },
+      {
+        "description": "ANA",
+        "isAnswered": true
+      },
+      {
+        "description": "ana",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Diretivas, pipes e controle de fluxo",
+    "question": "Como passar um argumento para um pipe customizado?",
+    "options": [
+      {
+        "description": "{{ valor | meuPipe(argumento) }}",
+        "isAnswered": false
+      },
+      {
+        "description": "{{ valor | meuPipe:argumento }}",
+        "isAnswered": true
+      },
+      {
+        "description": "{{ meuPipe -> valor }}",
+        "isAnswered": false
+      },
+      {
+        "description": "{{ valor.meuPipe(argumento) }}",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "JavaScript e TypeScript",
+    "question": "Qual é o resultado de 7 % 2 em JavaScript?",
+    "options": [
+      {
+        "description": "2",
+        "isAnswered": false
+      },
+      {
+        "description": "3,5",
+        "isAnswered": false
+      },
+      {
+        "description": "1",
+        "isAnswered": true
+      },
+      {
+        "description": "0",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "title": "JavaScript e TypeScript",
+    "question": "Qual diferença entre == e ===?",
+    "options": [
+      {
+        "description": "=== compara após converter tudo para string.",
+        "isAnswered": false
+      },
+      {
+        "description": "== sempre compara tipos também.",
+        "isAnswered": false
+      },
+      {
+        "description": "=== compara sem coerção de tipo.",
+        "isAnswered": true
+      },
+      {
+        "description": "Ambos são idênticos.",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "title": "JavaScript e TypeScript",
+    "question": "Qual declaração permite apenas string ou number em TypeScript?",
+    "options": [
+      {
+        "description": "let id: never;",
+        "isAnswered": false
+      },
+      {
+        "description": "let id: string | number;",
+        "isAnswered": true
+      },
+      {
+        "description": "let id: string[];",
+        "isAnswered": false
+      },
+      {
+        "description": "let id: string & number;",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "title": "JavaScript e TypeScript",
+    "question": "Qual método retorna os itens de um array que satisfazem uma condição?",
+    "options": [
+      {
+        "description": "push()",
+        "isAnswered": false
+      },
+      {
+        "description": "forEach()",
+        "isAnswered": false
+      },
+      {
+        "description": "map()",
+        "isAnswered": false
+      },
+      {
+        "description": "filter()",
+        "isAnswered": true
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "title": "JavaScript e TypeScript",
+    "question": "Como declarar um campo opcional em uma interface?",
+    "options": [
+      {
+        "description": "email: required string;",
+        "isAnswered": false
+      },
+      {
+        "description": "email?: string;",
+        "isAnswered": true
+      },
+      {
+        "description": "email = string;",
+        "isAnswered": false
+      },
+      {
+        "description": "email!: string;",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "title": "JavaScript e TypeScript",
+    "question": "O que user?.perfil?.nome faz?",
+    "options": [
+      {
+        "description": "Evita erro se user ou perfil for null/undefined.",
+        "isAnswered": true
+      },
+      {
+        "description": "Retorna sempre uma string vazia.",
+        "isAnswered": false
+      },
+      {
+        "description": "Cria automaticamente user e perfil.",
+        "isAnswered": false
+      },
+      {
+        "description": "Converte nome em booleano.",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Serviços, injeção e módulos",
+    "question": "Para que servem services em Angular?",
+    "options": [
+      {
+        "description": "Executar apenas animações CSS.",
+        "isAnswered": false
+      },
+      {
+        "description": "Compartilhar lógica, estado e operações entre partes da aplicação.",
+        "isAnswered": true
+      },
+      {
+        "description": "Criar rotas automaticamente.",
+        "isAnswered": false
+      },
+      {
+        "description": "Substituir todas as tags HTML.",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Serviços, injeção e módulos",
+    "question": "O que significa providedIn: 'root'?",
+    "options": [
+      {
+        "description": "Torna um serviço um componente visual.",
+        "isAnswered": false
+      },
+      {
+        "description": "Importa o serviço no HTML.",
+        "isAnswered": false
+      },
+      {
+        "description": "Registra um provider no injetor raiz da aplicação.",
+        "isAnswered": true
+      },
+      {
+        "description": "Cria uma instância nova a cada clique.",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Serviços, injeção e módulos",
+    "question": "Como obter um serviço via DI em um componente?",
+    "options": [
+      {
+        "description": "private api = ngOnInit(ApiService);",
+        "isAnswered": false
+      },
+      {
+        "description": "private api = @Component(ApiService);",
+        "isAnswered": false
+      },
+      {
+        "description": "private api = new ApiService();",
+        "isAnswered": false
+      },
+      {
+        "description": "private api = inject(ApiService);",
+        "isAnswered": true
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Serviços, injeção e módulos",
+    "question": "Qual é o efeito de declarar um serviço em providers de um componente?",
+    "options": [
+      {
+        "description": "Importa o serviço no template como pipe.",
+        "isAnswered": false
+      },
+      {
+        "description": "Obrigatoriamente transforma o serviço em singleton global.",
+        "isAnswered": false
+      },
+      {
+        "description": "Cria um provider no escopo daquele componente e seus descendentes aplicáveis.",
+        "isAnswered": true
+      },
+      {
+        "description": "Destrói o serviço antes de criar o componente.",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Serviços, injeção e módulos",
+    "question": "Em NgModule, onde ficam componentes não standalone pertencentes ao módulo?",
+    "options": [
+      {
+        "description": "bootstrap somente",
+        "isAnswered": false
+      },
+      {
+        "description": "providers",
+        "isAnswered": false
+      },
+      {
+        "description": "declarations",
+        "isAnswered": true
+      },
+      {
+        "description": "exports somente",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Serviços, injeção e módulos",
+    "question": "Em NgModule, qual metadata expõe declarações para outros módulos?",
+    "options": [
+      {
+        "description": "schemas",
+        "isAnswered": false
+      },
+      {
+        "description": "exports",
+        "isAnswered": true
+      },
+      {
+        "description": "bootstrap",
+        "isAnswered": false
+      },
+      {
+        "description": "providers",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "title": "Signals",
+    "question": "Como ler o valor de count = signal(0)?",
+    "options": [
+      {
+        "description": "count()",
+        "isAnswered": true
+      },
+      {
+        "description": "count.getValue()",
+        "isAnswered": false
+      },
+      {
+        "description": "count",
+        "isAnswered": false
+      },
+      {
+        "description": "count.value",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "title": "Signals",
+    "question": "Como alterar diretamente um writable signal para 10?",
+    "options": [
+      {
+        "description": "count.next(10)",
+        "isAnswered": false
+      },
+      {
+        "description": "count.set(10)",
+        "isAnswered": true
+      },
+      {
+        "description": "count().set(10)",
+        "isAnswered": false
+      },
+      {
+        "description": "count = 10",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "title": "Signals",
+    "question": "Qual código incrementa count em 1?",
+    "options": [
+      {
+        "description": "count.set(count)",
+        "isAnswered": false
+      },
+      {
+        "description": "count.next(1)",
+        "isAnswered": false
+      },
+      {
+        "description": "count++",
+        "isAnswered": false
+      },
+      {
+        "description": "count.update(n => n + 1)",
+        "isAnswered": true
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "title": "Signals",
+    "question": "Qual API representa um valor derivado de outros signals?",
+    "options": [
+      {
+        "description": "effect()",
+        "isAnswered": false
+      },
+      {
+        "description": "@Input()",
+        "isAnswered": false
+      },
+      {
+        "description": "computed()",
+        "isAnswered": true
+      },
+      {
+        "description": "subscribe()",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "title": "Signals",
+    "question": "Quando effect() é indicado?",
+    "options": [
+      {
+        "description": "Para substituir toda expressão derivada.",
+        "isAnswered": false
+      },
+      {
+        "description": "Para atualizar todos os signals sem dependências.",
+        "isAnswered": false
+      },
+      {
+        "description": "Para transformar um signal em writable automaticamente.",
+        "isAnswered": false
+      },
+      {
+        "description": "Para executar efeitos colaterais em resposta a mudanças de signals.",
+        "isAnswered": true
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "title": "Signals",
+    "question": "Por que evitar mutar diretamente um array armazenado em signal?",
+    "options": [
+      {
+        "description": "Arrays são sempre imutáveis no JavaScript.",
+        "isAnswered": false
+      },
+      {
+        "description": "O signal deixa de existir após push().",
+        "isAnswered": false
+      },
+      {
+        "description": "Signals aceitam somente tipos primitivos.",
+        "isAnswered": false
+      },
+      {
+        "description": "A alteração interna pode não produzir uma notificação de mudança.",
+        "isAnswered": true
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "title": "RxJS e Observables",
+    "question": "Qual é uma diferença entre Observable e Promise?",
+    "options": [
+      {
+        "description": "Promise pode emitir muitos valores e Observable apenas um.",
+        "isAnswered": false
+      },
+      {
+        "description": "Observable sempre executa de forma síncrona.",
+        "isAnswered": false
+      },
+      {
+        "description": "Toda Promise é cancelada automaticamente.",
+        "isAnswered": false
+      },
+      {
+        "description": "Observable pode emitir múltiplos valores ao longo do tempo; Promise resolve uma vez.",
+        "isAnswered": true
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "title": "RxJS e Observables",
+    "question": "Qual método permite receber emissões de um Observable?",
+    "options": [
+      {
+        "description": "set()",
+        "isAnswered": false
+      },
+      {
+        "description": "subscribe()",
+        "isAnswered": true
+      },
+      {
+        "description": "emit()",
+        "isAnswered": false
+      },
+      {
+        "description": "then()",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "title": "RxJS e Observables",
+    "question": "Qual operador RxJS transforma cada valor emitido?",
+    "options": [
+      {
+        "description": "tap()",
+        "isAnswered": false
+      },
+      {
+        "description": "map()",
+        "isAnswered": true
+      },
+      {
+        "description": "filter()",
+        "isAnswered": false
+      },
+      {
+        "description": "take()",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "title": "RxJS e Observables",
+    "question": "Qual operador ignora valores repetidos consecutivos?",
+    "options": [
+      {
+        "description": "debounceTime()",
+        "isAnswered": false
+      },
+      {
+        "description": "catchError()",
+        "isAnswered": false
+      },
+      {
+        "description": "distinctUntilChanged()",
+        "isAnswered": true
+      },
+      {
+        "description": "switchMap()",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "title": "RxJS e Observables",
+    "question": "Qual pipe assina um Observable no template e gerencia a assinatura?",
+    "options": [
+      {
+        "description": "json",
+        "isAnswered": false
+      },
+      {
+        "description": "currency",
+        "isAnswered": false
+      },
+      {
+        "description": "async",
+        "isAnswered": true
+      },
+      {
+        "description": "slice",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "title": "RxJS e Observables",
+    "question": "Qual operador é útil em uma busca que deve cancelar a requisição anterior quando chega novo termo?",
+    "options": [
+      {
+        "description": "mergeMap()",
+        "isAnswered": false
+      },
+      {
+        "description": "switchMap()",
+        "isAnswered": true
+      },
+      {
+        "description": "tap()",
+        "isAnswered": false
+      },
+      {
+        "description": "concatMap()",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "title": "Roteamento",
+    "question": "Onde Angular renderiza o componente correspondente à rota ativa?",
+    "options": [
+      {
+        "description": "<ng-template>",
+        "isAnswered": false
+      },
+      {
+        "description": "<route-view>",
+        "isAnswered": false
+      },
+      {
+        "description": "<router-link>",
+        "isAnswered": false
+      },
+      {
+        "description": "<router-outlet>",
+        "isAnswered": true
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "title": "Roteamento",
+    "question": "Como navegar por uma rota usando o template?",
+    "options": [
+      {
+        "description": "<a routerLink=\"/produtos\">Produtos</a>",
+        "isAnswered": true
+      },
+      {
+        "description": "<a route=\"/produtos\">Produtos</a>",
+        "isAnswered": false
+      },
+      {
+        "description": "<a ngRoute=\"/produtos\">Produtos</a>",
+        "isAnswered": false
+      },
+      {
+        "description": "<a routerOutlet=\"/produtos\">Produtos</a>",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "title": "Roteamento",
+    "question": "Qual serviço fornece os parâmetros da rota atual?",
+    "options": [
+      {
+        "description": "ActivatedRoute",
+        "isAnswered": true
+      },
+      {
+        "description": "RouterOutlet",
+        "isAnswered": false
+      },
+      {
+        "description": "HttpClient",
+        "isAnswered": false
+      },
+      {
+        "description": "LocationStrategy",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "title": "Roteamento",
+    "question": "Como definir um parâmetro dinâmico no path de uma rota?",
+    "options": [
+      {
+        "description": "path: 'produtos/{id}'",
+        "isAnswered": false
+      },
+      {
+        "description": "path: 'produtos/?id'",
+        "isAnswered": false
+      },
+      {
+        "description": "path: 'produtos/[id]'",
+        "isAnswered": false
+      },
+      {
+        "description": "path: 'produtos/:id'",
+        "isAnswered": true
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "title": "Roteamento",
+    "question": "Por que colocar a rota ** no final das rotas?",
+    "options": [
+      {
+        "description": "Porque ** habilita lazy loading.",
+        "isAnswered": false
+      },
+      {
+        "description": "Porque a ordem das rotas nunca importa.",
+        "isAnswered": false
+      },
+      {
+        "description": "Porque ** só funciona em rotas filhas.",
+        "isAnswered": false
+      },
+      {
+        "description": "Porque o roteador usa a primeira correspondência e ** captura qualquer path restante.",
+        "isAnswered": true
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "title": "Roteamento",
+    "question": "Qual é a função de um guard canActivate?",
+    "options": [
+      {
+        "description": "Converter parâmetros de rota em números.",
+        "isAnswered": false
+      },
+      {
+        "description": "Impedir automaticamente todo acesso ao backend.",
+        "isAnswered": false
+      },
+      {
+        "description": "Decidir se a navegação para determinada rota pode prosseguir.",
+        "isAnswered": true
+      },
+      {
+        "description": "Definir o CSS do componente da rota.",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "title": "Formulários",
+    "question": "Qual import é necessário para usar [(ngModel)]?",
+    "options": [
+      {
+        "description": "ReactiveFormsModule somente",
+        "isAnswered": false
+      },
+      {
+        "description": "HttpClient",
+        "isAnswered": false
+      },
+      {
+        "description": "FormsModule",
+        "isAnswered": true
+      },
+      {
+        "description": "RouterModule",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "title": "Formulários",
+    "question": "Qual import disponibiliza formGroup e formControlName?",
+    "options": [
+      {
+        "description": "ReactiveFormsModule",
+        "isAnswered": true
+      },
+      {
+        "description": "CurrencyPipe",
+        "isAnswered": false
+      },
+      {
+        "description": "FormsModule somente",
+        "isAnswered": false
+      },
+      {
+        "description": "BrowserModule somente",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "title": "Formulários",
+    "question": "Qual classe representa um campo individual de formulário reativo?",
+    "options": [
+      {
+        "description": "FormGroup",
+        "isAnswered": false
+      },
+      {
+        "description": "Validators",
+        "isAnswered": false
+      },
+      {
+        "description": "FormArray",
+        "isAnswered": false
+      },
+      {
+        "description": "FormControl",
+        "isAnswered": true
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "title": "Formulários",
+    "question": "Como exigir que um FormControl seja preenchido?",
+    "options": [
+      {
+        "description": "new FormControl('', Validator.notEmpty)",
+        "isAnswered": false
+      },
+      {
+        "description": "new FormControl('', validate: true)",
+        "isAnswered": false
+      },
+      {
+        "description": "new FormControl('', required = true)",
+        "isAnswered": false
+      },
+      {
+        "description": "new FormControl('', Validators.required)",
+        "isAnswered": true
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "title": "Formulários",
+    "question": "Qual propriedade indica que um campo recebeu e perdeu o foco?",
+    "options": [
+      {
+        "description": "dirty",
+        "isAnswered": false
+      },
+      {
+        "description": "touched",
+        "isAnswered": true
+      },
+      {
+        "description": "valid",
+        "isAnswered": false
+      },
+      {
+        "description": "pending",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "title": "Formulários",
+    "question": "Qual diferença entre setValue() e patchValue() em um FormGroup?",
+    "options": [
+      {
+        "description": "Ambos exigem todos os controles.",
+        "isAnswered": false
+      },
+      {
+        "description": "patchValue sempre apaga os campos omitidos.",
+        "isAnswered": false
+      },
+      {
+        "description": "setValue exige a estrutura completa; patchValue aceita atualização parcial.",
+        "isAnswered": true
+      },
+      {
+        "description": "setValue funciona apenas com campos de texto.",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "title": "HTTP e práticas fundamentais",
+    "question": "Qual API disponibiliza o HttpClient em uma aplicação standalone moderna?",
+    "options": [
+      {
+        "description": "provideHttpClient()",
+        "isAnswered": true
+      },
+      {
+        "description": "HttpClient()",
+        "isAnswered": false
+      },
+      {
+        "description": "inject(HttpHeaders)",
+        "isAnswered": false
+      },
+      {
+        "description": "provideRouter()",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "title": "HTTP e práticas fundamentais",
+    "question": "Qual é o tipo de retorno de http.get<Usuario[]>('/api/usuarios')?",
+    "options": [
+      {
+        "description": "Usuario[] imediatamente",
+        "isAnswered": false
+      },
+      {
+        "description": "Promise<Usuario[]>",
+        "isAnswered": false
+      },
+      {
+        "description": "Observable<Usuario[]>",
+        "isAnswered": true
+      },
+      {
+        "description": "string",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "title": "HTTP e práticas fundamentais",
+    "question": "Qual método HTTP é geralmente usado para criar um recurso?",
+    "options": [
+      {
+        "description": "POST",
+        "isAnswered": true
+      },
+      {
+        "description": "HEAD",
+        "isAnswered": false
+      },
+      {
+        "description": "DELETE",
+        "isAnswered": false
+      },
+      {
+        "description": "GET",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "title": "HTTP e práticas fundamentais",
+    "question": "Quando normalmente a requisição de um Observable do HttpClient é disparada?",
+    "options": [
+      {
+        "description": "Somente no ngOnDestroy.",
+        "isAnswered": false
+      },
+      {
+        "description": "Quando o Observable é assinado.",
+        "isAnswered": true
+      },
+      {
+        "description": "Quando o CSS termina de carregar.",
+        "isAnswered": false
+      },
+      {
+        "description": "No instante da declaração da variável.",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "title": "HTTP e práticas fundamentais",
+    "question": "Como lidar com um erro de Observable retornando um valor alternativo?",
+    "options": [
+      {
+        "description": "catchError(() => of([]))",
+        "isAnswered": true
+      },
+      {
+        "description": "filter(error => true)",
+        "isAnswered": false
+      },
+      {
+        "description": "take(0)",
+        "isAnswered": false
+      },
+      {
+        "description": "map(() => throwError())",
+        "isAnswered": false
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "title": "HTTP e práticas fundamentais",
+    "question": "Qual hook é usado para liberar recursos ao destruir um componente?",
+    "options": [
+      {
+        "description": "ngOnChanges",
+        "isAnswered": false
+      },
+      {
+        "description": "ngOnInit",
+        "isAnswered": false
+      },
+      {
+        "description": "ngAfterViewInit",
+        "isAnswered": false
+      },
+      {
+        "description": "ngOnDestroy",
+        "isAnswered": true
+      }
+    ]
+  }
+]

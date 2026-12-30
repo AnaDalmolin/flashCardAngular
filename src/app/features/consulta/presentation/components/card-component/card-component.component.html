@@ -1,1 +1,47 @@
-<p>card-component works!</p>
+<button
+  type="button"
+  class="scene"
+  (click)="toggle()"
+  [attr.aria-pressed]="flipped()"
+>
+  <div class="card" [class.is-flipped]="flipped()">
+    <div class="face front">
+      <header class="card-header">
+        <div class="header-left">
+          <span class="badge-number">{{ flashCard().id }}</span>
+          <span class="header-label">PERGUNTA</span>
+        </div>
+        <span class="side-label">FRENTE</span>
+      </header>
+      <div class="divider"></div>
+
+      <div class="card-body">
+        <h2 class="question">{{ flashCard().question }}</h2>
+
+        <ul class="options">
+          @for (opt of flashCard().options; track opt.description) {
+            <li class="option-item">
+              <span class="option-text">{{ opt.description }}</span>
+            </li>
+          }
+        </ul>
+      </div>
+    </div>
+
+    <div class="face back">
+      <header class="card-header">
+        <div class="header-left">
+          <span class="badge-number">{{ flashCard().id }}</span>
+          <span class="header-label">RESPOSTA</span>
+        </div>
+        <span class="side-label">VERSO</span>
+      </header>
+
+      <div class="divider"></div>
+
+      <div class="card-body">
+        <h2 class="answer-title">{{ optionChecked()  }}</h2>
+      </div>
+    </div>
+  </div>
+</button>
